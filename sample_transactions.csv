@@ -1,0 +1,31 @@
+date,description,category,type,amount,payment_method
+2026-10-02,Monthly salary,Salary,Income,28000,Bank transfer
+2026-10-03,Groceries,Food,Expense,1850,UPI
+2026-10-04,Bus pass,Transport,Expense,650,UPI
+2026-10-06,Internet bill,Bills,Expense,799,UPI
+2026-10-09,Books,Education,Expense,1200,Card
+2026-10-12,Freelance design,Freelance,Income,3500,Bank transfer
+2026-10-14,Cafe,Food,Expense,480,UPI
+2026-10-18,Clothes,Shopping,Expense,2200,Card
+2026-10-21,Movie,Entertainment,Expense,650,UPI
+2026-10-24,Medicine,Health,Expense,390,Cash
+2026-11-02,Monthly salary,Salary,Income,28000,Bank transfer
+2026-11-03,Groceries,Food,Expense,2100,UPI
+2026-11-04,Auto rides,Transport,Expense,900,UPI
+2026-11-06,Electricity bill,Bills,Expense,1450,UPI
+2026-11-08,Online course,Education,Expense,999,Card
+2026-11-11,Freelance design,Freelance,Income,2500,Bank transfer
+2026-11-14,Restaurant,Food,Expense,1250,UPI
+2026-11-18,Shopping,Shopping,Expense,4200,Card
+2026-11-20,Concert,Entertainment,Expense,1800,UPI
+2026-11-23,Pharmacy,Health,Expense,550,Cash
+2026-12-01,Monthly salary,Salary,Income,28000,Bank transfer
+2026-12-02,Groceries,Food,Expense,1950,UPI
+2026-12-03,Metro and bus,Transport,Expense,780,UPI
+2026-12-05,Phone bill,Bills,Expense,599,UPI
+2026-12-08,Study material,Education,Expense,1450,Card
+2026-12-10,Freelance task,Freelance,Income,4200,Bank transfer
+2026-12-12,Food delivery,Food,Expense,1600,UPI
+2026-12-15,Winter jacket,Shopping,Expense,5200,Card
+2026-12-19,Streaming subscription,Entertainment,Expense,399,UPI
+2026-12-22,Clinic visit,Health,Expense,850,Cash

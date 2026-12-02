@@ -1,0 +1,1 @@
+The `data/` folder stores the local SQLite database created automatically when the app runs. The database is excluded from Git by `.gitignore`. Do not commit personal financial records.
